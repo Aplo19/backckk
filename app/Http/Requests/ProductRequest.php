@@ -27,7 +27,6 @@ class ProductRequest extends FormRequest
             'name' => 'required|string|max:255',
             'description' => 'nullable|string',
             'price' => 'required|numeric|min:1',
-            'stock' => 'required|integer|min:0',
         ];
     }
 }

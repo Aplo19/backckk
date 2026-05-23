@@ -2,11 +2,15 @@
 
 namespace Database\Seeders;
 
-use App\Models\Product;
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use App\Models\Product;
 
 class ProductSeeder extends Seeder
 {
+    /**
+     * Run the database seeds.
+     */
     public function run(): void
     {
         Product::create([
@@ -14,23 +18,20 @@ class ProductSeeder extends Seeder
             'name' => 'Laptop Gamer',
             'description' => 'Una laptop potente para todas tus necesidades.',
             'price' => 999.99,
-            'stock' => 10,
         ]);
 
         Product::create([
             'category_id' => 2,
             'name' => 'Camiseta',
-            'description' => 'Una camiseta comoda y de alta calidad.',
+            'description' => 'Una camiseta cómoda y de alta calidad.',
             'price' => 19.99,
-            'stock' => 50,
         ]);
 
         Product::create([
             'category_id' => 3,
-            'name' => 'Sofa',
-            'description' => 'Un sofa elegante y comodo para tu sala de estar.',
+            'name' => 'Sofá',
+            'description' => 'Un sofá elegante y cómodo para tu sala de estar.',
             'price' => 499.99,
-            'stock' => 5,
         ]);
     }
 }
